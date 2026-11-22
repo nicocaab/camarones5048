@@ -131,10 +131,22 @@
       "fecha": "2026-07-21",
       "notas": "Ingresado como ARS $1.728.350 · TC oficial venta $1.500 · 21/7/2026",
       "vinculadoA": 4
+    },
+    {
+      "id": 14,
+      "desc": "Aire acondicionado frio",
+      "ambiente": "General",
+      "categoria": "Equipamiento",
+      "monto": 63,
+      "estado": "pagado",
+      "proveedor": "",
+      "fecha": "2026-11-22",
+      "notas": "Ingresado como ARS $100.000 · TC oficial venta $1.600 · 21/11/2026",
+      "vinculadoA": null
     }
   ],
   "presupuesto": 200000,
-  "nextId": 14,
+  "nextId": 15,
   "docs": [
     {
       "id": 78,
