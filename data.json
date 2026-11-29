@@ -379,26 +379,6 @@
       "addedAt": "20/9/2026"
     },
     {
-      "id": 164,
-      "name": "Patio05.jpg",
-      "category": "fotos",
-      "src": "https://raw.githubusercontent.com/nicocaab/camarones5048/main/docs/1789906024608_Patio05.jpg",
-      "srcType": "github",
-      "ghPath": "docs/1789906024608_Patio05.jpg",
-      "notes": "",
-      "addedAt": "20/9/2026"
-    },
-    {
-      "id": 165,
-      "name": "Patio06.jpg",
-      "category": "fotos",
-      "src": "https://raw.githubusercontent.com/nicocaab/camarones5048/main/docs/1789906025797_Patio06.jpg",
-      "srcType": "github",
-      "ghPath": "docs/1789906025797_Patio06.jpg",
-      "notes": "",
-      "addedAt": "20/9/2026"
-    },
-    {
       "id": 166,
       "name": "patio.mp4",
       "category": "videos",
