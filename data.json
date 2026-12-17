@@ -143,10 +143,22 @@
       "fecha": "2026-11-22",
       "notas": "Ingresado como ARS $100.000 · TC oficial venta $1.600 · 21/11/2026",
       "vinculadoA": null
+    },
+    {
+      "id": 15,
+      "desc": "Arquitecto: presupuesto para crédito hipotecario",
+      "ambiente": "General",
+      "categoria": "Honorarios",
+      "monto": 280,
+      "estado": "pagado",
+      "proveedor": "Arquitecto",
+      "fecha": "2026-12-17",
+      "notas": "Ingresado como ARS $460.000 · TC oficial venta $1.645 · 17/12/2026",
+      "vinculadoA": null
     }
   ],
   "presupuesto": 200000,
-  "nextId": 15,
+  "nextId": 16,
   "docs": [
     {
       "id": 78,
