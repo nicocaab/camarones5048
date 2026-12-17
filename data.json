@@ -61,18 +61,6 @@
       "vinculadoA": null
     },
     {
-      "id": 5,
-      "desc": "Obra",
-      "ambiente": "General",
-      "categoria": "Construcción",
-      "monto": 85000,
-      "estado": "cotizado",
-      "proveedor": "",
-      "fecha": "2026-05-09",
-      "notas": "Estimado inicial",
-      "vinculadoA": null
-    },
-    {
       "id": 10,
       "desc": "65% inmobiliaria",
       "ambiente": "General",
