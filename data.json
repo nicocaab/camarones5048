@@ -395,10 +395,22 @@
       "fecha": "2026-12-22",
       "notas": "Ingresado como ARS $50.000 · TC oficial venta $1.655 · 22/12/2026",
       "vinculadoA": null
+    },
+    {
+      "id": 37,
+      "desc": "Volquetes",
+      "ambiente": "General",
+      "categoria": "Demolición",
+      "monto": 121,
+      "estado": "cotizado",
+      "proveedor": "",
+      "fecha": "2026-12-22",
+      "notas": "Ingresado como ARS $200.000 · TC oficial venta $1.655 · 22/12/2026",
+      "vinculadoA": null
     }
   ],
   "presupuesto": 200000,
-  "nextId": 37,
+  "nextId": 38,
   "docs": [
     {
       "id": 78,
