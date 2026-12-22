@@ -430,7 +430,7 @@
       "proveedor": "",
       "fecha": "2026-12-22",
       "notas": "Ingresado como ARS $500.000 · TC oficial venta $1.655 · 22/12/2026",
-      "vinculadoA": null
+      "vinculadoA": 20
     }
   ],
   "presupuesto": 200000,
