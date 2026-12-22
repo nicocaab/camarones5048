@@ -407,10 +407,22 @@
       "fecha": "2026-12-22",
       "notas": "Ingresado como ARS $200.000 · TC oficial venta $1.655 · 22/12/2026",
       "vinculadoA": null
+    },
+    {
+      "id": 38,
+      "desc": "Albañileria Semana 01",
+      "ambiente": "General",
+      "categoria": "Construcción",
+      "monto": 453,
+      "estado": "cotizado",
+      "proveedor": "",
+      "fecha": "2026-12-22",
+      "notas": "Ingresado como ARS $750.000 · TC oficial venta $1.655 · 22/12/2026",
+      "vinculadoA": null
     }
   ],
   "presupuesto": 200000,
-  "nextId": 38,
+  "nextId": 39,
   "docs": [
     {
       "id": 78,
