@@ -371,10 +371,22 @@
       "fecha": "2026-12-16",
       "notas": "Cotización 16/12/2026: ARS $4.000.000 · dólar de referencia $1.534 (hoja Costos)\nEstimado de Javi, falta cotizar",
       "vinculadoA": null
+    },
+    {
+      "id": 35,
+      "desc": "Direccion de obra cuota 1",
+      "ambiente": "General",
+      "categoria": "Honorarios",
+      "monto": 906,
+      "estado": "pagado",
+      "proveedor": "",
+      "fecha": "2026-12-22",
+      "notas": "Ingresado como ARS $1.500.000 · TC oficial venta $1.655 · 22/12/2026",
+      "vinculadoA": null
     }
   ],
   "presupuesto": 200000,
-  "nextId": 35,
+  "nextId": 36,
   "docs": [
     {
       "id": 78,
