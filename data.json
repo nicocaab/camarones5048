@@ -419,10 +419,22 @@
       "fecha": "2026-12-22",
       "notas": "Ingresado como ARS $750.000 · TC oficial venta $1.655 · 22/12/2026",
       "vinculadoA": 16
+    },
+    {
+      "id": 39,
+      "desc": "Adelanto electricista",
+      "ambiente": "General",
+      "categoria": "Instalaciones",
+      "monto": 302,
+      "estado": "pagado",
+      "proveedor": "",
+      "fecha": "2026-12-22",
+      "notas": "Ingresado como ARS $500.000 · TC oficial venta $1.655 · 22/12/2026",
+      "vinculadoA": null
     }
   ],
   "presupuesto": 200000,
-  "nextId": 39,
+  "nextId": 40,
   "docs": [
     {
       "id": 78,
