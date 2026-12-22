@@ -383,10 +383,22 @@
       "fecha": "2026-12-22",
       "notas": "Ingresado como ARS $1.500.000 · TC oficial venta $1.655 · 22/12/2026",
       "vinculadoA": 8
+    },
+    {
+      "id": 36,
+      "desc": "Caja chica",
+      "ambiente": "General",
+      "categoria": "Construcción",
+      "monto": 30,
+      "estado": "pagado",
+      "proveedor": "",
+      "fecha": "2026-12-22",
+      "notas": "Ingresado como ARS $50.000 · TC oficial venta $1.655 · 22/12/2026",
+      "vinculadoA": null
     }
   ],
   "presupuesto": 200000,
-  "nextId": 36,
+  "nextId": 37,
   "docs": [
     {
       "id": 78,
