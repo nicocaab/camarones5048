@@ -431,10 +431,22 @@
       "fecha": "2026-12-22",
       "notas": "Ingresado como ARS $500.000 · TC oficial venta $1.655 · 22/12/2026",
       "vinculadoA": 20
+    },
+    {
+      "id": 40,
+      "desc": "Materiales",
+      "ambiente": "General",
+      "categoria": "Construcción",
+      "monto": 25000,
+      "estado": "cotizado",
+      "proveedor": "",
+      "fecha": "2026-12-22",
+      "notas": "",
+      "vinculadoA": null
     }
   ],
   "presupuesto": 200000,
-  "nextId": 40,
+  "nextId": 41,
   "docs": [
     {
       "id": 78,
