@@ -491,10 +491,22 @@
       "fecha": "2026-12-23",
       "notas": "Ingresado como ARS $682.000 · TC BCRA A3500 $1.629,22 · 23/12/2026",
       "vinculadoA": 40
+    },
+    {
+      "id": 45,
+      "desc": "Bacha cocina",
+      "ambiente": "Cocina",
+      "categoria": "Mobiliario",
+      "monto": 133,
+      "estado": "pagado",
+      "proveedor": "",
+      "fecha": "2026-12-27",
+      "notas": "Ingresado como ARS $220.000 · TC oficial venta $1.655 · 26/12/2026",
+      "vinculadoA": null
     }
   ],
   "presupuesto": 200000,
-  "nextId": 45,
+  "nextId": 46,
   "docs": [
     {
       "id": 78,
