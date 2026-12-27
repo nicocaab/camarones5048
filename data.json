@@ -503,10 +503,22 @@
       "fecha": "2026-12-27",
       "notas": "Ingresado como ARS $220.000 · TC oficial venta $1.655 · 26/12/2026",
       "vinculadoA": null
+    },
+    {
+      "id": 46,
+      "desc": "Portero eléctrico",
+      "ambiente": "General",
+      "categoria": "Equipamiento",
+      "monto": 110,
+      "estado": "pagado",
+      "proveedor": "",
+      "fecha": "2026-12-27",
+      "notas": "Ingresado como ARS $179.000 · TC BCRA A3500 $1.629,93 · 27/12/2026",
+      "vinculadoA": null
     }
   ],
   "presupuesto": 200000,
-  "nextId": 46,
+  "nextId": 47,
   "docs": [
     {
       "id": 78,
