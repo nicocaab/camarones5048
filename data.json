@@ -515,10 +515,22 @@
       "fecha": "2026-12-27",
       "notas": "Ingresado como ARS $179.000 · TC BCRA A3500 $1.629,93 · 27/12/2026",
       "vinculadoA": null
+    },
+    {
+      "id": 47,
+      "desc": "Grifería cocina FV One",
+      "ambiente": "Cocina",
+      "categoria": "Equipamiento",
+      "monto": 48,
+      "estado": "pagado",
+      "proveedor": "",
+      "fecha": "2026-12-28",
+      "notas": "Ingresado como ARS $78.000 · TC BCRA A3500 $1.630,00 · 28/12/2026",
+      "vinculadoA": null
     }
   ],
   "presupuesto": 200000,
-  "nextId": 47,
+  "nextId": 48,
   "docs": [
     {
       "id": 78,
