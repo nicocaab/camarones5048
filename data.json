@@ -527,10 +527,58 @@
       "fecha": "2026-12-28",
       "notas": "Ingresado como ARS $78.000 · TC BCRA A3500 $1.630,00 · 28/12/2026",
       "vinculadoA": null
+    },
+    {
+      "id": 48,
+      "desc": "Volquete",
+      "ambiente": "General",
+      "categoria": "Construcción",
+      "monto": 123,
+      "estado": "pagado",
+      "proveedor": "",
+      "fecha": "2026-12-29",
+      "notas": "Ingresado como ARS $200.000 · TC BCRA A3500 $1.629,97 · 29/12/2026",
+      "vinculadoA": 40
+    },
+    {
+      "id": 49,
+      "desc": "Pisos de madera",
+      "ambiente": "General",
+      "categoria": "Terminaciones",
+      "monto": 601,
+      "estado": "pagado",
+      "proveedor": "",
+      "fecha": "2026-12-29",
+      "notas": "Ingresado como ARS $980.000 · TC BCRA A3500 $1.629,97 · 29/12/2026",
+      "vinculadoA": 22
+    },
+    {
+      "id": 50,
+      "desc": "Semana 2 albañilería",
+      "ambiente": "General",
+      "categoria": "Construcción",
+      "monto": 460,
+      "estado": "pagado",
+      "proveedor": "Hernan Mora",
+      "fecha": "2026-12-29",
+      "notas": "Ingresado como ARS $750.000 · TC BCRA A3500 $1.629,97 · 29/12/2026",
+      "vinculadoA": 16
+    },
+    {
+      "id": 51,
+      "desc": "Adelanto electricista/gasista",
+      "ambiente": "General",
+      "categoria": "Instalaciones",
+      "monto": 1534,
+      "estado": "pagado",
+      "proveedor": "Walter Casafus",
+      "fecha": "2026-12-29",
+      "notas": "Ingresado como ARS $2.500.000 · TC BCRA A3500 $1.629,97 · 29/12/2026",
+      "vinculadoA": 21
     }
   ],
   "presupuesto": 200000,
-  "nextId": 48,
+  "nextId": 52,
   "docs": [
     {
       "id": 78,
