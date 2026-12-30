@@ -326,14 +326,14 @@
     },
     {
       "id": 31,
-      "desc": "Calefacción (estimado, falta cotizar)",
+      "desc": "Calefacción: caldera y 7 radiadores (Gabriel Caldaia)",
       "categoria": "Instalaciones",
       "ambiente": "General",
-      "monto": 5000,
+      "monto": 4756,
       "estado": "cotizado",
       "proveedor": "Gabriel Caldaia",
-      "fecha": "2026-12-16",
-      "notas": "Cotización 16/12/2026 en USD 5.000,00\nEstimado de Javi, falta cotizar",
+      "fecha": "2026-12-30",
+      "notas": "Cotización final 30/12/2026 en USD 4.756\nCaldera y 7 radiadores con accesorios USD 2.406 · Cañería y mano de obra etapa 1 USD 1.900 · Etapa 2 (colocación de radiadores y puesta en marcha) USD 450",
       "vinculadoA": null
     },
     {
