@@ -506,7 +506,7 @@
     },
     {
       "id": 46,
-      "desc": "Portero eléctrico",
+      "desc": "Portero eléctrico semana 01",
       "ambiente": "General",
       "categoria": "Equipamiento",
       "monto": 110,
@@ -518,7 +518,7 @@
     },
     {
       "id": 47,
-      "desc": "Grifería cocina FV One",
+      "desc": "Grifería cocina FV One semana 02",
       "ambiente": "Cocina",
       "categoria": "Equipamiento",
       "monto": 48,
@@ -530,7 +530,7 @@
     },
     {
       "id": 48,
-      "desc": "Volquete",
+      "desc": "Volquete semana 02",
       "ambiente": "General",
       "categoria": "Construcción",
       "monto": 123,
@@ -542,7 +542,7 @@
     },
     {
       "id": 49,
-      "desc": "Pisos de madera",
+      "desc": "Pisos de madera semana 02",
       "ambiente": "General",
       "categoria": "Terminaciones",
       "monto": 601,
@@ -554,7 +554,7 @@
     },
     {
       "id": 50,
-      "desc": "Semana 2 albañilería",
+      "desc": "Albañilería semana 02",
       "ambiente": "General",
       "categoria": "Construcción",
       "monto": 460,
@@ -566,7 +566,7 @@
     },
     {
       "id": 51,
-      "desc": "Adelanto electricista/gasista",
+      "desc": "Adelanto electricista/gasista semana 02",
       "ambiente": "General",
       "categoria": "Instalaciones",
       "monto": 1534,
