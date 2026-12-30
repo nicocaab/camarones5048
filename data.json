@@ -386,7 +386,7 @@
     },
     {
       "id": 36,
-      "desc": "Caja chica",
+      "desc": "Caja chica semana 01",
       "ambiente": "General",
       "categoria": "Construcción",
       "monto": 30,
@@ -398,7 +398,7 @@
     },
     {
       "id": 37,
-      "desc": "Volquetes",
+      "desc": "Volquete semana 01",
       "ambiente": "General",
       "categoria": "Demolición",
       "monto": 121,
@@ -410,7 +410,7 @@
     },
     {
       "id": 38,
-      "desc": "Albañileria Semana 01",
+      "desc": "Albañilería semana 01",
       "ambiente": "General",
       "categoria": "Construcción",
       "monto": 453,
@@ -470,7 +470,7 @@
     },
     {
       "id": 43,
-      "desc": "Materiales",
+      "desc": "Materiales semana 01",
       "ambiente": "General",
       "categoria": "Construcción",
       "monto": 347,
@@ -482,7 +482,7 @@
     },
     {
       "id": 44,
-      "desc": "Materiales",
+      "desc": "Materiales semana 01",
       "ambiente": "General",
       "categoria": "Construcción",
       "monto": 419,
@@ -506,7 +506,7 @@
     },
     {
       "id": 46,
-      "desc": "Portero eléctrico semana 01",
+      "desc": "Portero eléctrico",
       "ambiente": "General",
       "categoria": "Equipamiento",
       "monto": 110,
@@ -518,7 +518,7 @@
     },
     {
       "id": 47,
-      "desc": "Grifería cocina FV One semana 02",
+      "desc": "Grifería cocina FV One",
       "ambiente": "Cocina",
       "categoria": "Equipamiento",
       "monto": 48,
@@ -542,7 +542,7 @@
     },
     {
       "id": 49,
-      "desc": "Pisos de madera semana 02",
+      "desc": "Pisos de madera",
       "ambiente": "General",
       "categoria": "Terminaciones",
       "monto": 601,
@@ -566,7 +566,7 @@
     },
     {
       "id": 51,
-      "desc": "Adelanto electricista/gasista semana 02",
+      "desc": "Adelanto electricista/gasista",
       "ambiente": "General",
       "categoria": "Instalaciones",
       "monto": 1534,
@@ -578,7 +578,7 @@
     },
     {
       "id": 52,
-      "desc": "Adelanto Gabriel calderas semana 02",
+      "desc": "Adelanto Gabriel calderas",
       "ambiente": "General",
       "categoria": "Instalaciones",
       "monto": 800,
@@ -590,7 +590,7 @@
     },
     {
       "id": 53,
-      "desc": "Extractor de aire cocina, sanitarios y griferías semana 02",
+      "desc": "Extractor de aire cocina, sanitarios y griferías",
       "ambiente": "General",
       "categoria": "Equipamiento",
       "monto": 1190,
